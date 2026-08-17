@@ -72,25 +72,12 @@
 ### 📌 Featured Project
 
 **[Retail Sales Analytics: Trends, Product Mix, Customers, Geography & Logistics](https://github.com/KarimHai06/Retail-Sales-Analysis)**
+
 Full analytics cycle on 9,800+ retail transactions: data cleaning, feature engineering, trend & seasonality analysis, Pareto (80/20) concentration, customer segmentation, and actionable business recommendations.
 `Python` `Pandas` `Plotly`
 
 ---
 
 ### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KarimHai06&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarimHai06&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KarimHai06&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <a href="https://t.me/KarimKhairullin">Telegram</a> ·
-  <a href="mailto:kkhairull2-c@my.cityu.edu.hk">Email</a>
-</p>
+<p align="center"> <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=KarimHai06&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" /> <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=KarimHai06&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=KarimHai06&theme=tokyonight&hide_border=true&cache_seconds=1800" /> </p>
+<p align="center"> <a href="https://t.me/KarimKhairullin">Telegram</a> · <a href="mailto:kkhairull2-c@my.cityu.edu.hk">Email</a> </p>
